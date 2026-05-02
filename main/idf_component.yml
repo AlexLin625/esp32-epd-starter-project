@@ -1,0 +1,9 @@
+dependencies:
+  espressif/esp_wifi_provisioning: "*"
+  espressif/esp_netif: "*"
+  espressif/esp_hw_support: "*"
+  espressif/esp_system: "*"
+  espressif/esp_event: "*"
+  espressif/esp_sntp: "*"
+  espressif/Adafruit_GFX: "*"
+  espressif/GxEPD2: "*"

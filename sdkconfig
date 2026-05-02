@@ -1,0 +1,11 @@
+# This is the project's sdkconfig file with essential configurations
+# Most configurations are left at their default values
+
+#
+# Automatically generated file; DO NOT EDIT.
+# Espressif IoT Development Framework Configuration
+#
+CONFIG_IDF_TARGET_ESP32=y
+
+# Other configurations would typically be here, but we're keeping it minimal for the starter project
+# Users can run 'idf.py menuconfig' to configure additional options as needed
